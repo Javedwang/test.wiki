@@ -1,1 +1,1 @@
- <center>Made by RongChain PHPTeam</center>
+Made by RongChain PHPTeam
